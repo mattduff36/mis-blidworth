@@ -20,7 +20,7 @@ export default function Home() {
           {/* Coming Soon Header */}
           <div className="mb-12">
             <h1 className="text-5xl md:text-6xl font-bold text-blue-900 mb-4">
-              Coming Soon
+              Website Coming Soon
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 mb-8">
               We're building something special for the Men in Sheds community
