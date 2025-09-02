@@ -23,7 +23,7 @@ export default function Home() {
               Website Coming Soon
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 mb-8">
-              We're building something special for the Men in Sheds community
+              We&apos;re building something special for the Men in Sheds community
             </p>
           </div>
 
